@@ -1,0 +1,108 @@
+{
+  "clientes": [
+    {
+      "id": 1,
+      "nome": "Ana Souza",
+      "telefone": "(11) 99001-0001",
+      "prioridade": "urgente"
+    },
+    {
+      "id": 2,
+      "nome": "Bruno Lima",
+      "telefone": "(11) 99001-0002",
+      "prioridade": "normal"
+    },
+    {
+      "id": 3,
+      "nome": "Carla Mendes",
+      "telefone": "(11) 99001-0003",
+      "prioridade": "preferencial"
+    },
+    {
+      "id": 4,
+      "nome": "Diego Costa",
+      "telefone": "(11) 99001-0004",
+      "prioridade": "normal"
+    },
+    {
+      "id": 5,
+      "nome": "Elena Ferreira",
+      "telefone": "(11) 99001-0005",
+      "prioridade": "preferencial"
+    },
+    {
+      "id": 6,
+      "nome": "Jonatas",
+      "telefone": "1155789554",
+      "prioridade": "normal"
+    }
+  ],
+  "atendentes": [
+    {
+      "id": 3,
+      "nome": "Dra. Almeida",
+      "ocupado": false
+    },
+    {
+      "id": 10,
+      "nome": "Dr. Ricardo Silva",
+      "ocupado": false
+    },
+    {
+      "id": 11,
+      "nome": "Dra. Mariana Lima",
+      "ocupado": false
+    }
+  ],
+  "atendimentos": [
+    {
+      "id": 1,
+      "id_cliente": 1,
+      "id_atendente": 10,
+      "inicio": "2024-06-01 08:10:00",
+      "fim": "2024-06-01 08:25:00",
+      "duracao_min": 15.0
+    },
+    {
+      "id": 2,
+      "id_cliente": 2,
+      "id_atendente": 11,
+      "inicio": "2024-06-01 08:15:00",
+      "fim": "2024-06-01 08:42:00",
+      "duracao_min": 27.0
+    },
+    {
+      "id": 3,
+      "id_cliente": 3,
+      "id_atendente": 10,
+      "inicio": "2024-06-01 09:00:00",
+      "fim": "2024-06-01 09:18:00",
+      "duracao_min": 18.0
+    },
+    {
+      "id": 4,
+      "id_cliente": 1,
+      "id_atendente": 11,
+      "inicio": "2024-06-02 10:05:00",
+      "fim": "2024-06-02 10:22:00",
+      "duracao_min": 17.0
+    },
+    {
+      "id": 5,
+      "id_cliente": 4,
+      "id_atendente": 10,
+      "inicio": "2024-06-02 11:00:00",
+      "fim": "2026-06-07 02:46:36",
+      "duracao_min": 1057906.6
+    },
+    {
+      "id": 6,
+      "id_cliente": 5,
+      "id_atendente": 3,
+      "inicio": "2026-06-07 02:46:08",
+      "fim": "2026-06-07 02:46:42",
+      "duracao_min": 0.57
+    }
+  ],
+  "prox_id": 7
+}
